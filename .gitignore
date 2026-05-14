@@ -1,37 +1,26 @@
-# Node.js dependencies
-node_modules/
-
 # Python virtual environments
 .venv/
 venv/
+ml/venv312/
+ml/logs/
 
-# Logs
-logs/
-*.log
+# Node modules
+node_modules/
 
-# Cache
+# Python cache
 __pycache__/
 *.pyc
-*.pyo
 
-# Datasets
-datasets/
-
-# Large model files
+# ML models
+*.h5
 *.pt
 *.pth
 *.ckpt
 *.bin
-*.h5
 
 # Build files
 dist/
 build/
 
-# Temp files
-*.tmp
-*.temp
-*.swp
-*.swo
+# OS files
 .DS_Store
-Thumbs.db
