@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Aggri Assist
 
 ## Overview
@@ -93,3 +94,6 @@ Place the trained model in the `models/` directory.
 
 ## License
 This project is licensed under the MIT License.
+=======
+# Aggri_Assist
+>>>>>>> da18f801bb278d0475e6ce9d4c1ad2418eb66ccb
