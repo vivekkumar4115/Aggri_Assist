@@ -1,0 +1,45 @@
+Disease: Tomato Bacterial Spot (Xanthomonas vesicatoria)
+Crop: Tomato
+Region: Maharashtra, Karnataka, Andhra Pradesh, Tamil Nadu, Gujarat, Madhya Pradesh, West Bengal
+
+Symptoms:
+- Small, dark brown to black, water-soaked spots on leaves (1-3 mm diameter)
+- Spots become angular and are often surrounded by a yellow halo
+- Severely infected leaves turn yellow and drop prematurely (defoliation)
+- Raised, scab-like spots on fruit surface that are rough and brown
+- Fruit spots are slightly raised with a water-soaked border
+- Stems and petioles may also show dark elongated lesions
+- Heavy infection during flowering causes blossom drop and reduced fruit set
+
+Prevention:
+- Use certified disease-free seeds and healthy transplants
+- Hot water seed treatment: soak seeds at 50°C for 25 minutes before planting
+- Practice 2-3 year crop rotation with non-solanaceous crops (avoid tomato, pepper, eggplant in same field)
+- Avoid overhead irrigation — use drip irrigation to keep foliage dry
+- Maintain wide spacing (60 cm x 45 cm) for good air circulation
+- Remove and destroy infected plant debris immediately after harvest
+- Mulch with straw or plastic to prevent soil splash onto lower leaves
+- Use disease-resistant hybrids where available
+
+Treatment:
+- Spray Copper oxychloride 50% WP at 2.5 g/L water at 10-day intervals during disease-prone weather
+- Apply Streptomycin sulphate at 0.5 g/L + Copper oxychloride at 2.5 g/L as a combination spray
+- Use Kasugamycin 3% SL at 2 mL/L for bacterial control
+- Bordeaux mixture (1%) can be used as a preventive spray before disease appears
+- Bio-control: spray Pseudomonas fluorescens at 10 g/L as a preventive measure
+- Apply neem oil at 3 mL/L as an organic alternative for mild infections
+
+Precautions:
+- Avoid working in the field when foliage is wet — bacteria spread easily through water splashes
+- Disinfect stakes, cages, and tools with 10% bleach solution between uses
+- Do not compost infected plant material — burn it or dispose far from the field
+- Copper sprays can cause leaf burn in hot weather — spray in early morning or evening
+- Follow the recommended interval between last spray and harvest (7-14 days depending on product)
+- Rotate between copper and streptomycin to avoid bacterial resistance
+
+Fertilizer Notes:
+- Apply calcium-rich fertilizers to strengthen cell walls and reduce bacterial entry
+- Use 120:60:60 NPK kg/ha ratio with split nitrogen application
+- Foliar spray of calcium chloride (0.5%) improves fruit quality and disease tolerance
+- Apply well-decomposed compost at 20 tonnes/ha for better soil biology
+- Avoid excess nitrogen which produces soft, disease-prone tissue

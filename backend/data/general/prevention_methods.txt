@@ -1,0 +1,56 @@
+Topic: Integrated Disease Prevention Methods for Indian Agriculture
+Crop: General (All major crops)
+Region: All India
+
+Cultural Prevention Methods:
+- Practice crop rotation: never grow the same crop family in the same field for more than 2 consecutive seasons
+- Use certified disease-free seeds from reputable sources or government seed corporations
+- Select disease-resistant varieties recommended for your specific region and agro-climatic zone
+- Maintain optimal plant spacing to ensure good air circulation and reduce humidity around foliage
+- Remove and destroy crop debris after harvest — many pathogens survive in stubble
+- Deep summer ploughing exposes soil-borne pathogens to sunlight and kills them
+- Maintain proper drainage to prevent waterlogging which promotes fungal and bacterial diseases
+- Rogue out (remove) infected plants as soon as symptoms appear to prevent spread
+
+Seed Treatment:
+- Chemical: Carboxin + Thiram (Vitavax Power) at 2 g/kg seed — protects against seed-borne fungi
+- Chemical: Carbendazim 50% WP at 2 g/kg seed — broad-spectrum fungal protection
+- Biological: Trichoderma viride at 4 g/kg seed — biocontrol agent against soil-borne fungi
+- Biological: Pseudomonas fluorescens at 10 g/kg seed — protects against bacterial diseases
+- Hot water treatment: soak seeds at 52°C for 10-30 minutes (varies by crop) to kill internal infections
+- Always treat seeds at least 24 hours before sowing for uniform coating and drying
+
+Biological Control:
+- Trichoderma harzianum: apply at 2.5 kg/ha mixed with FYM for soil-borne disease control
+- Pseudomonas fluorescens: foliar spray at 10 g/L for leaf diseases
+- Bacillus subtilis: effective against bacterial wilts and leaf spots
+- Beauveria bassiana: for controlling insect vectors that transmit plant viruses
+- Verticillium lecanii: for whitefly and thrips control (virus vector management)
+- Neem products (Azadirachtin): broad-spectrum pest deterrent at 3 mL/L
+
+Integrated Pest Management (IPM) Practices:
+- Monitor fields weekly using yellw sticky traps and pheromone traps
+- Identify the exact disease before applying any chemical — wrong treatment wastes money
+- Use economic threshold levels (ETL) — spray only when pest/disease levels justify the cost
+- Alternate between chemical groups to prevent pathogen resistance
+- Always follow label recommendations for dosage, timing, and pre-harvest intervals
+- Prefer bio-agents and cultural methods first; use chemicals as a last resort
+
+Water Management for Disease Control:
+- Avoid overhead sprinkler irrigation for crops prone to foliar diseases (use drip or furrow)
+- Drain paddy fields periodically to control bacterial blight and sheath rot
+- Do not irrigate in the evening — wet foliage overnight promotes fungal germination
+- Maintain optimal soil moisture — both waterlogging and drought stress increase disease susceptibility
+
+Nursery Hygiene:
+- Use sterilized soil or soilless media for raising nursery seedlings
+- Protect nursery beds with insect-proof nets (40-50 mesh) against virus-carrying insects
+- Treat nursery soil with Formaldehyde (2%) or solarize for 2-3 weeks before planting
+- Space seedlings adequately in the nursery to prevent damping-off disease
+- Use Trichoderma-enriched potting mix for disease-suppressive nursery conditions
+
+Emergency Measures:
+- If a new or unknown disease appears, collect samples and contact the nearest Krishi Vigyan Kendra (KVK)
+- Photograph symptoms from multiple angles for remote expert consultation
+- Isolate affected area — do not irrigate from affected to healthy fields
+- Report outbreaks to the District Agriculture Officer for advisory support

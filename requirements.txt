@@ -1,0 +1,4 @@
+# AgriAssist — Project Requirements
+# This file is a shortcut to install all backend dependencies.
+
+-r backend/requirements.txt

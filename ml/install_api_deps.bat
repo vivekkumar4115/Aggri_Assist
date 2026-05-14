@@ -1,0 +1,3 @@
+@echo off
+echo [ML] Installing all dependencies (training + API) with Python 3.12 venv...
+"%~dp0venv312\Scripts\pip.exe" install -r "%~dp0api\requirements.txt"

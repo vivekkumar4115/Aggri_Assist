@@ -1,0 +1,3 @@
+@echo off
+echo [ML] Starting model training with Python 3.12 (TensorFlow)...
+"%~dp0venv312\Scripts\python.exe" "%~dp0training\train.py" %*

@@ -1,0 +1,42 @@
+Disease: Rice Blast (Magnaporthe oryzae)
+Crop: Rice
+Region: Bihar, West Bengal, Assam, Odisha, Tamil Nadu, Punjab, Uttar Pradesh
+
+Symptoms:
+- Diamond-shaped or spindle-shaped lesions on leaves with grey or white centers and dark brown borders
+- Lesions on nodes causing the stem to break (node blast)
+- Neck of the panicle turns brown-black causing the panicle to fall over (neck blast)
+- Small brown specks on leaf blades that enlarge rapidly under humid conditions
+- Severely infected leaves dry out completely within a few days
+
+Prevention:
+- Use blast-resistant varieties such as Pusa Basmati-1, CO-39, or Tetep
+- Avoid excessive nitrogen fertilizer application (do not exceed 100 kg N/ha)
+- Maintain proper spacing between plants (20 cm x 15 cm) for good air circulation
+- Remove and destroy infected crop debris after harvest
+- Avoid late planting as delayed crops are more susceptible
+- Use certified disease-free seed for planting
+- Practice crop rotation with non-host crops like pulses or vegetables
+
+Treatment:
+- Spray Tricyclazole 75% WP at 0.6 g/L of water at the first sign of disease
+- Apply Isoprothiolane 40% EC at 1.5 mL/L as a foliar spray
+- Use Carbendazim 50% WP at 1 g/L as a preventive spray during tillering stage
+- For severe infection, spray Kasugamycin 3% SL at 2.5 mL/L
+- Apply two sprays at 10-15 day intervals during the disease-prone period (July-September)
+- Drain excess water from fields to reduce humidity around plants
+
+Precautions:
+- Always wear protective clothing, gloves, and a mask when spraying fungicides
+- Do not spray during strong winds or before expected rainfall
+- Follow the recommended waiting period before harvesting after the last spray
+- Do not mix fungicides with other chemicals unless recommended
+- Store fungicides in a cool, dry place away from children and livestock
+- Dispose of empty containers safely — never reuse for food or water
+
+Fertilizer Notes:
+- Split nitrogen application into 3 doses: basal, tillering, and panicle initiation
+- Use potassium (K) fertilizers to strengthen plant cell walls and improve disease resistance
+- Apply silicon-based fertilizers (calcium silicate) to enhance leaf toughness
+- Avoid applying nitrogen during cloudy or rainy weather as it promotes blast development
+- Recommended NPK ratio: 120:60:60 kg/ha for blast-prone areas

@@ -1,0 +1,41 @@
+Disease: Wheat Loose Smut (Ustilago tritici)
+Crop: Wheat
+Region: Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Rajasthan, Bihar
+
+Symptoms:
+- Infected heads emerge earlier than healthy ones and appear as a mass of dark olive-green to black powdery spores
+- The entire ear head is replaced by a mass of smut spores covered by a thin membrane
+- The membrane ruptures and spores are dispersed by wind, leaving behind only the bare rachis (central stalk)
+- Infected plants may be slightly taller than healthy plants
+- No visible symptoms during vegetative growth — disease is only visible at ear emergence
+- Spore masses have a fishy or unpleasant odor
+
+Prevention:
+- Use certified treated seed from disease-free lots
+- Hot water seed treatment: soak seed in water at 52°C for 10 minutes, then cool and dry immediately
+- Solar seed treatment: soak seed for 4 hours in water, then spread thinly on a polythene sheet in bright sunlight for 4 hours
+- Grow resistant or tolerant varieties: HD-2851, WH-542, PBW-343
+- Rogue out infected plants before spore dispersal (remove and burn affected heads early)
+- Do not save seed from fields with smut infection for next season
+
+Treatment:
+- Seed treatment with Carboxin 75% WP (Vitavax) at 2.5 g/kg of seed is the most effective control
+- Alternatively, treat with Carbendazim 50% WP at 2.5 g/kg seed
+- Thiram 75% WP at 2.5 g/kg seed as a preventive treatment
+- Combination seed treatment: Carboxin + Thiram (Vitavax Power) at 2 g/kg seed
+- There are no effective foliar sprays — the disease must be controlled through seed treatment only
+- Bio-agent Trichoderma viride at 4 g/kg seed can be used as an organic alternative
+
+Precautions:
+- Seed treatment MUST be done before sowing — there is no cure after infection establishes
+- Wear a dust mask when treating seeds with fungicide powder
+- Treated seeds should not be consumed by humans or animals
+- Store treated seeds separately and label them clearly as "Treated — Not for consumption"
+- Ensure uniform coating of fungicide on all seeds for effective protection
+- Dispose of infected plant material by burning — do not compost
+
+Fertilizer Notes:
+- Well-nourished plants recover better; apply recommended NPK (120:60:40 kg/ha)
+- Good soil health with adequate organic matter reduces the impact of smut
+- Apply zinc sulphate at 25 kg/ha for better tillering and vigor
+- Balanced nutrition does not prevent smut but helps the plant compensate with healthy tillers

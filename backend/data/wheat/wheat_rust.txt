@@ -1,0 +1,43 @@
+Disease: Wheat Rust (Puccinia spp.)
+Crop: Wheat
+Region: Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Rajasthan, Bihar, Gujarat
+
+Symptoms:
+- Yellow rust (stripe rust): Yellow-orange pustules arranged in stripes along leaf veins
+- Brown rust (leaf rust): Small circular orange-brown pustules scattered on leaf upper surface
+- Black rust (stem rust): Large dark reddish-brown to black pustules on stems and leaf sheaths
+- Pustules release powdery spores when rubbed; spores stain fingers orange or brown
+- Severe infection causes early leaf senescence and shriveled grains
+- Plants may lodge (fall over) in cases of heavy stem rust infection
+
+Prevention:
+- Grow rust-resistant varieties: HD-2967, DBW-187, PBW-725, or WH-1105
+- Sow wheat at the recommended time (November 1-25 for North India) — late sowing increases rust risk
+- Avoid excessive irrigation during February-March when rust is most active
+- Destroy volunteer wheat plants and wild grass hosts near fields
+- Use seed treatment with Carboxin + Thiram (Vitavax Power) at 2 g/kg seed
+- Monitor fields regularly from January onwards for early detection
+- Maintain recommended crop density — do not overseed
+
+Treatment:
+- Spray Propiconazole 25% EC (Tilt) at 1 mL/L of water at the first sign of rust pustules
+- Apply Tebuconazole 25.9% EC at 1 mL/L as an alternative fungicide
+- Use Mancozeb 75% WP at 2.5 g/L as a broad-spectrum fungicide spray
+- For severe cases, apply a second spray 15 days after the first application
+- Spray early in the morning or late evening for best coverage and absorption
+- Combine fungicide spray with 0.5% urea solution for better leaf uptake
+
+Precautions:
+- Begin monitoring from mid-January; spray at the first sign of pustules — delay reduces effectiveness
+- Do not spray within 30 days of expected harvest (observe pre-harvest interval)
+- Wear rubber gloves and a face mask during spraying operations
+- Avoid spraying if rain is expected within 6 hours
+- Rotate fungicide groups to prevent resistance buildup
+- Keep children and animals away from treated fields for at least 24 hours
+
+Fertilizer Notes:
+- Apply nitrogen in split doses: 50% at sowing + 25% at first irrigation + 25% at second irrigation
+- Use potassium fertilizers (Muriate of Potash) at 40 kg/ha to strengthen cell walls
+- Apply phosphorus at 60 kg/ha at sowing for strong root development
+- Foliar spray of 2% DAP (Di-Ammonium Phosphate) at boot stage improves grain filling even under rust attack
+- Avoid late top-dressing of nitrogen as it promotes succulent growth susceptible to rust

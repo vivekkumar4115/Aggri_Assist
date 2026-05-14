@@ -1,0 +1,50 @@
+Topic: Fertilizer Guide for Major Indian Crops
+Crop: General (Rice, Wheat, Tomato, Cotton, Sugarcane, Pulses)
+Region: All India
+
+General Principles:
+- Always test soil before applying fertilizers — use Soil Health Card recommendations
+- Split nitrogen into 2-3 doses to prevent leaching and maximize uptake
+- Apply phosphorus and potassium as basal dose at the time of sowing or transplanting
+- Use organic manures (FYM, compost, vermicompost) to supplement chemical fertilizers
+- Maintain soil pH between 6.0-7.5 for optimal nutrient availability
+
+Rice (Kharif Season):
+- Recommended NPK: 120:60:60 kg/ha
+- Nitrogen: Apply in 3 splits — 50% basal + 25% at tillering + 25% at panicle initiation
+- DAP 100 kg/ha at transplanting + MOP 100 kg/ha at transplanting
+- Top-dress with Urea 65 kg/ha each at 21 and 42 days after transplanting
+- Apply zinc sulphate at 25 kg/ha to prevent zinc deficiency (common in rice paddies)
+- Use green manuring with Dhaincha (Sesbania) before rice transplanting for organic matter
+
+Wheat (Rabi Season):
+- Recommended NPK: 120:60:40 kg/ha
+- Nitrogen: Apply in 2 splits — 50% at sowing + 50% at first irrigation (21 days)
+- DAP 130 kg/ha at sowing + MOP 67 kg/ha at sowing
+- Top-dress with Urea 130 kg/ha at first irrigation
+- Late sown wheat: reduce nitrogen to 80 kg/ha as the crop duration is shorter
+- Apply sulphur at 20 kg/ha for improved grain protein content
+
+Tomato:
+- Recommended NPK: 150:80:80 kg/ha
+- Apply half nitrogen + full phosphorus + half potassium at transplanting
+- Remaining nitrogen and potassium in two equal splits at 30 and 60 days after transplanting
+- Foliar spray of 19:19:19 (NPK) at 5 g/L during flowering and fruit development
+- Apply calcium nitrate at 5 g/L as foliar spray to prevent blossom end rot
+- Micronutrient spray: Borax 0.2% + ZnSO4 0.5% during vegetative growth
+
+Organic Alternatives:
+- Vermicompost: 5 tonnes/ha as basal application
+- Neem cake: 250 kg/ha — also acts as a pest repellent
+- Bone meal: 500 kg/ha for phosphorus supply
+- Wood ash: 200 kg/ha for potassium supply
+- Liquid bio-fertilizers: Azotobacter, PSB (Phosphorus Solubilizing Bacteria), KMB (Potassium Mobilizing Bacteria)
+- Panchagavya: spray at 3% concentration for overall plant health
+
+Important Precautions:
+- Do not apply urea and DAP together in the same application — it causes nitrogen loss through volatilization
+- Always irrigate within 24 hours after top-dressing urea
+- Store fertilizers in a dry, covered place away from moisture
+- Keep fertilizers away from children, animals, and food storage
+- Do not mix micronutrients with alkaline fertilizers (e.g., lime + iron sulphate)
+- Use biofertilizers after chemical seed treatment, not simultaneously
