@@ -24,3 +24,7 @@ build/
 
 # OS files
 .DS_Store
+
+# Added datasets and logs
+logs/
+datasets/
